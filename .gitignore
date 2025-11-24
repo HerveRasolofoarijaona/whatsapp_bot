@@ -1,0 +1,22 @@
+ Environnement virtuel
+venv/
+env/
+
+# Profil Chrome (contient vos sessions)
+chrome_profile/
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Config locale
+config_local.py
